@@ -77,7 +77,7 @@ export const signUp =async (req, res) => {
      });
 
       res.status(201).json({message: "User Signed Up",  iserror: false}) ;
-    // res.send({user: userCreated})
+
     }
  }catch(err){
   console.log(err)

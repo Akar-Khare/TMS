@@ -47,18 +47,3 @@ router.get('/logout',logOut)
 router.get('/getComment/:id',getComment)
 router.post('/addComment',addComment)
 router.get('/person',isAuthenticated,person)
-
-// const expressServer = app.listen(port, () => {
-//   console.log(`Example router listening on port ${port}`)
-// })
-
-// const io = new Server(expressServer,{
-//   cors: {
-//     origin: "http://localhost:5173"
-//   }
-// })
-
-
-// io.on('connection', (socket) => {
-//   console.log('a user connected');
-// });
